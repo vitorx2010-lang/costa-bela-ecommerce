@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Lato:wght@400;500;700&family=Open+Sans:wght@400;500;600;700&display=swap');
+
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -42,84 +44,141 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+/* Costa Bela Design Tokens - Light Mode */
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
+  /* Brand Colors */
+  --costa-primary: oklch(0.65 0.15 170);
+  --costa-accent: oklch(0.65 0.2 30);
+  --costa-warn: oklch(0.85 0.2 60);
+  
+  /* Semantic Colors */
+  --primary: var(--costa-primary);
+  --primary-foreground: oklch(1 0 0);
+  --accent: var(--costa-accent);
+  --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
+  
+  /* Neutral Colors */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.1 0.01 65);
+  --card: oklch(0.98 0.001 286.375);
+  --card-foreground: oklch(0.1 0.01 65);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.1 0.01 65);
+  --muted: oklch(0.93 0.002 286.375);
+  --muted-foreground: oklch(0.55 0.016 285.938);
+  --secondary: oklch(0.98 0.001 286.375);
+  --secondary-foreground: oklch(0.4 0.015 65);
   --border: oklch(0.92 0.004 286.32);
   --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
+  --ring: var(--costa-primary);
+  
+  /* Sidebar */
+  --sidebar: oklch(0.98 0.001 286.375);
+  --sidebar-foreground: oklch(0.1 0.01 65);
+  --sidebar-primary: var(--costa-primary);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: var(--costa-accent);
+  --sidebar-accent-foreground: oklch(1 0 0);
   --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+  --sidebar-ring: var(--costa-primary);
+  
+  /* Charts */
+  --chart-1: var(--costa-primary);
+  --chart-2: var(--costa-accent);
+  --chart-3: oklch(0.7 0.15 200);
+  --chart-4: oklch(0.65 0.15 290);
+  --chart-5: oklch(0.6 0.15 120);
+  
+  /* Radius */
+  --radius: 0.75rem;
+  
+  /* Animation Tokens */
+  --ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur-base: 240ms;
+  --dur-long: 420ms;
 }
 
+/* Costa Bela Design Tokens - Dark Mode */
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
+  --primary: oklch(0.7 0.12 170);
+  --primary-foreground: oklch(0.1 0.01 65);
+  --accent: oklch(0.7 0.18 30);
+  --accent-foreground: oklch(0.1 0.01 65);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  
+  --background: oklch(0.08 0.01 285.823);
+  --foreground: oklch(0.95 0.01 65);
+  --card: oklch(0.12 0.01 285.885);
+  --card-foreground: oklch(0.95 0.01 65);
+  --popover: oklch(0.12 0.01 285.885);
+  --popover-foreground: oklch(0.95 0.01 65);
+  --muted: oklch(0.2 0.01 286.033);
+  --muted-foreground: oklch(0.7 0.01 286.067);
+  --secondary: oklch(0.15 0.01 286.033);
+  --secondary-foreground: oklch(0.8 0.01 65);
+  --border: oklch(0.2 0.01 286.033);
+  --input: oklch(0.15 0.01 286.033);
+  --ring: oklch(0.7 0.12 170);
+  
+  --sidebar: oklch(0.12 0.01 285.885);
+  --sidebar-foreground: oklch(0.95 0.01 65);
+  --sidebar-primary: oklch(0.7 0.12 170);
+  --sidebar-primary-foreground: oklch(0.1 0.01 65);
+  --sidebar-accent: oklch(0.7 0.18 30);
+  --sidebar-accent-foreground: oklch(0.1 0.01 65);
+  --sidebar-border: oklch(0.2 0.01 286.033);
+  --sidebar-ring: oklch(0.7 0.12 170);
+  
+  --chart-1: oklch(0.7 0.12 170);
+  --chart-2: oklch(0.7 0.18 30);
+  --chart-3: oklch(0.65 0.12 200);
+  --chart-4: oklch(0.6 0.12 290);
+  --chart-5: oklch(0.55 0.12 120);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  
   body {
     @apply bg-background text-foreground;
+    font-family: 'Lato', 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl;
+  }
+  
+  h5 {
+    @apply text-lg md:text-xl;
+  }
+  
+  h6 {
+    @apply text-base md:text-lg;
+  }
+  
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
   [type="button"]:not(:disabled),
@@ -134,24 +193,11 @@
 }
 
 @layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
+    padding-left: 1rem;
     padding-right: 1rem;
   }
 
@@ -162,16 +208,234 @@
 
   @media (min-width: 640px) {
     .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
+      padding-left: 1.5rem;
       padding-right: 1.5rem;
     }
   }
 
   @media (min-width: 1024px) {
     .container {
-      padding-left: 2rem; /* 32px - desktop padding */
+      padding-left: 2rem;
       padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
+      max-width: 1280px;
     }
+  }
+
+  /* Costa Bela Component Styles */
+  .btn-primary {
+    @apply px-6 py-3 rounded-lg font-semibold text-white transition-all duration-200;
+    background-color: var(--primary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  .btn-accent {
+    @apply px-6 py-3 rounded-lg font-semibold text-white transition-all duration-200;
+    background-color: var(--accent);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .btn-accent:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .btn-accent:active {
+    transform: scale(0.98);
+  }
+
+  .card-product {
+    @apply rounded-lg overflow-hidden transition-all duration-200;
+    background-color: var(--card);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+
+  .card-product:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+  }
+
+  .badge-promo {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-semibold;
+    background-color: var(--accent);
+    color: white;
+  }
+
+  .badge-stock {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium;
+    background-color: var(--muted);
+    color: var(--foreground);
+  }
+
+  .badge-stock.low {
+    background-color: var(--costa-warn);
+    color: #111827;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes flyToCart {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(100px, -100px) scale(0.5);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--dur-base) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-up {
+  animation: slideInUp var(--dur-base) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-down {
+  animation: slideInDown var(--dur-base) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft var(--dur-base) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight var(--dur-base) var(--ease-smooth) forwards;
+}
+
+.animate-pulse-subtle {
+  animation: pulse 800ms var(--ease-smooth) forwards;
+}
+
+.animate-fly-to-cart {
+  animation: flyToCart 600ms var(--ease-smooth) forwards;
+}
+
+.animate-bounce-subtle {
+  animation: bounce 600ms var(--ease-smooth);
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--muted) 25%,
+    rgba(255, 255, 255, 0.2) 50%,
+    var(--muted) 75%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: var(--dur-base) !important;
+    animation-delay: 0s !important;
+    transition-duration: var(--dur-base) !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .animate-fade-in,
+  .animate-slide-in-up,
+  .animate-slide-in-down,
+  .animate-slide-in-left,
+  .animate-slide-in-right,
+  .animate-pulse-subtle,
+  .animate-fly-to-cart,
+  .animate-bounce-subtle {
+    animation: fadeIn var(--dur-base) linear forwards !important;
   }
 }

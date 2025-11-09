@@ -1,0 +1,9 @@
+{
+  "query": "DROP TABLE IF EXISTS audit_logs, email_templates, reviews, wishlist_items, static_pages, promo_banners, site_settings, hero_slides, coupons, promotions, orders, cart_items, product_variants, products, users;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user aKHzyrk27exvsCf.root --database BK9Rv3myYBWDRry64ErLre --execute DROP TABLE IF EXISTS audit_logs, email_templates, reviews, wishlist_items, static_pages, promo_banners, site_settings, hero_slides, coupons, promotions, orders, cart_items, product_variants, products, users;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1182
+}

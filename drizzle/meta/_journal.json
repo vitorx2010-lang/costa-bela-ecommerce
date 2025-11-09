@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "mysql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1762682288736,
+      "tag": "0000_wise_tempest",
+      "breakpoints": true
+    }
+  ]
 }
